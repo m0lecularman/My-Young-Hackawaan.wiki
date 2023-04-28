@@ -1,0 +1,4 @@
+This article relates to our Lab because help desk jobs are a backbone of cybersecurity jobs, a common entry-level position that we are likely to have opportunities with, and a great way to practice fundamentals and familiarize with a variety of cyber landscapes and problems.
+Help Desk Professionals often end up representing the entire company due to the fact that many people's initial interactions with a company, both inside and outside, are with a Help Desk Professional. Help desk positions are an area where hard skills and soft skills, critical thinking, and problem analysis all come in to play, and it is a great place to either gain or hone these strengths.
+
+## Things I want to know more about
