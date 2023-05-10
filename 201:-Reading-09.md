@@ -1,0 +1,14 @@
+This reading is important because SOPs are a primary way to implement or enforce a policy. Policies steer the mission, vision, and goals of an organization, but without SOPs, policies are not actionable. SOPs also encourage both consistency in execution and demonstrating compliance with or achievement of targets described in a service level agreement.
+A standard operating procedure (SOP) is a procedure that is specific to your company or organization that describes the activities necessary to complete a particular task.
+Writing SOPs should not be done without having a plan. To develop a plan, first draw a simple flowchart to map the activities of the procedure from beginning to end. This helps form the outline and scope of the SOP as well as confirm the sequence of activities.
+Next, combine any closely-related topics so that the SOP becomes more concise and readable. 
+Consider that SOPs should be Readable, Consumable, Understandable, Actionable, and Measurable.
+Check to ensure for the right balance regarding the number of activities within an SOP. If you don’t have enough detail, the SOP is useless; it’s not worth reading. If you have too much detail, the SOP is useless; no one will read it. I recommend keeping an SOP in the general range of five to seven steps. This approach helps with readability and censurability—sufficient depth without being overwhelming.
+Follow five guiding principles when writing an SOP:
+-Keep it simple. Keep in mind that especially at the Service Desk, the SOP is likely to be referenced while handling a customer contact. The SOP should augment and reinforce training; it is not a substitute for training.
+-SOPs must be portable. Even if an underpinning application or tool is changed, the “what, when, and why” generally will not. This is why I use work instructions to map the SOP to the underpinning tool.
+-Flowcharts and diagrams tell a story. People learn and interpret information in different ways. Some people like to read about how something should be done, others like to see “the big picture” and then read the details. Having a flowchart or diagrams (as appropriate) is a great way to quickly communicate what activities are addressed within the SOP.
+-Consistency counts. Develop and use a consistent format or template to help make the SOP consumable.
+-It’s about the audience. However you write your SOPs, keep in mind that you’re writing them for your audience. If the SOP does not work for your audience, your SOP doesn’t work. Conduct regular periodic reviews of SOPs with the people that use them to identify and incorporate improvements.
+
+Sources: https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx
