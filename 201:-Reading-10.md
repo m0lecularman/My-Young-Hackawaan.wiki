@@ -1,0 +1,2 @@
+This reading was relevant to the assigned lab because the lab was intended to teach us how to use VEEAM and similar software, which was designed to back up, restore and replicate data on virtual machines (VMs). 
+Cloning and backing up VMs is useful for quickly deploying multiple virtual machines with the same setup. An example would be starting a team that needs to be able to work in a homogeneous environment.
