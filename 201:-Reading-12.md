@@ -1,0 +1,1 @@
+Today's reading focused on pfsense, which is a program that can turn a computer into a fully functional router/firewall. This is relevant because we will be using pfsense as a highly customizeable firewall for future lab assignments. 
