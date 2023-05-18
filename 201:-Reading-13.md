@@ -1,0 +1,2 @@
+This reading was about the Amazon Elastic Compute Cloud (EC2), which is an IaaS service that provides virtual servers based on the Xen hypervisor. It consisted mostly of diagrams and images intended to familiarize readers with the structure of the Amazon cloud VM architecture. This will be relevant in today's lab as we explore deploying these VMs.
+This will also be useful in our future careers if we decide to utilize cloud-based VMs.
