@@ -1,0 +1,4 @@
+What are the differences between SPAN and TAP? Port mirroring, also known as SPAN or roving analysis, is a method of monitoring network traffic which forwards a copy of each incoming and/or outgoing packet from one (or several) port(s) (or VLAN) of a switch to another port where the analysis device is connected. Port mirroring can be managed locally or remotely.
+A network TAP (Terminal Access Point) is a hardware device which can passively capture traffic on a network. It is commonly used to monitor the traffic between two points in the network. If the network between these two points consists of a physical cable, a network TAP may be the best way to capture traffic.
+What types of network devices can support network traffic mirroring? network switches or routers
+How can network traffic mirroring be used for network security? It captures detailed data that can be used to analyze network traffic. It's like an identical model created for you to look at
