@@ -1,0 +1,2 @@
+Explain the role of a Domain Controller? Windows domains provide network administrators with a way to manage a large number of PCs and control them from one place. One or more servers -- known as domain controllers -- have control over the domain and the computers on it.
+What is the benefit of being able to login with the same username and password on any computer joined to the domain?This allows businesses and schools to remotely manage laptops they provide to their employees and students.
